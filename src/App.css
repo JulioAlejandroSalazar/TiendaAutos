@@ -36,3 +36,19 @@
     transform: rotate(360deg);
   }
 }
+
+.app-container {
+  padding-bottom: 60px;
+}
+
+.page {
+  padding: 20px;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  background-color: #282c34; /* fondo */
+  color: white; /* texto */
+  font-family: Arial, sans-serif;
+}
