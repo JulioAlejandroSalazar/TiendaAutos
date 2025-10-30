@@ -1,20 +1,21 @@
-# 🚗 Tienda de Autos - Sitio Web con React
+# 🚗 Tienda Autos
 
-## 📝 Descripción
-Este proyecto consiste en el desarrollo de un sitio web para la **venta de vehículos**, implementado con **React**, **JavaScript**, **HTML** y **CSS**.  
-El sitio incluye una **página principal** y dos secciones adicionales, con navegación dinámica mediante **React Router**.
+## 📌 Descripción
+Este proyecto es una aplicación web desarrollada en **React** que simula una tienda de venta de vehículos.  
+Permite **visualizar información**, **contactar con la empresa**, y **gestionar un inventario de autos** mediante un formulario de ingreso y una tabla de listado.  
+
+El proyecto continúa la **Actividad Formativa 1**, incorporando nuevas funcionalidades y un diseño mejorado con **Tailwind CSS**.
 
 ---
 
-## 🌐 Estructura del sitio
+## 🧩 Características principales
 
-El sitio cuenta con tres páginas principales:
-
-- **🏠 Inicio:** Página principal con la presentación de la tienda y descripción general.  
-- **👥 Quiénes Somos:** Información sobre la empresa, su historia y valores.  
-- **📞 Contáctanos:** Datos de contacto, teléfono y correo para atención al cliente.
-
-En la parte superior se encuentra una **barra de navegación (navbar)** que permite acceder a cada una de las secciones de forma sencilla.
+- 🌐 Navegación entre páginas mediante **React Router DOM**.
+- ⚙️ Estado global para almacenar los vehículos disponibles.
+- 🧾 Formulario para **agregar nuevos vehículos** al inventario.
+- 📋 Página con **tabla dinámica** que lista todos los vehículos registrados.
+- 🎨 Estilos implementados con **Tailwind CSS** para una interfaz moderna y responsiva.
+- 📱 Diseño adaptable a distintos tamaños de pantalla.
 
 ---
 
@@ -25,6 +26,7 @@ En la parte superior se encuentra una **barra de navegación (navbar)** que perm
 - **HTML5**
 - **CSS3**
 - **JavaScript (ES6+)**
+- **Tailwind CSS**
 
 ---
 
