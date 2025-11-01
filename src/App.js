@@ -11,9 +11,9 @@ import "./App.css";
 function App() {
   return (
     <VehiculosProvider>
-      <Router>
-        <div className="app-container">
-          <Navbar />
+    <Router>
+      <div className="app-container flex flex-col min-h-screen">
+        <main className="flex-grow">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/quienes-somos" element={<QuienesSomos />} />
@@ -21,9 +21,11 @@ function App() {
             <Route path="/inventario" element={<Inventario />} />
             <Route path="/agregar" element={<AgregarVehiculo />} />
           </Routes>
-        </div>
-      </Router>
-    </VehiculosProvider>
+        </main>
+        <Navbar />
+      </div>
+    </Router>
+  </VehiculosProvider>
   );
 }
 

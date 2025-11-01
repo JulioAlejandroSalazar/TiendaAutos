@@ -52,3 +52,9 @@ body {
   color: white; /* texto */
   font-family: Arial, sans-serif;
 }
+
+.navbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
