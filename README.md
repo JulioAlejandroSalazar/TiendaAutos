@@ -2,19 +2,23 @@
 
 ## 📌 Descripción
 Este proyecto es una aplicación web desarrollada en **React** que simula una tienda de venta de vehículos.  
-Permite **visualizar información**, **contactar con la empresa**, y **gestionar un inventario de autos** mediante un formulario de ingreso y una tabla de listado.  
+Permite **visualizar información**, **contactar con la empresa**, y **gestionar un inventario de autos** mediante un formulario de ingreso, una tabla dinámica y un sistema de filtrado avanzado.  
 
-El proyecto continúa la **Actividad Formativa 1**, incorporando nuevas funcionalidades y un diseño mejorado con **Tailwind CSS**.
+El proyecto continúa la **Actividad Formativa 1**, incorporando nuevas funcionalidades como el **filtrado por marca y modelo**, la **visualización de detalles del vehículo**, y la opción de **marcar autos como posibles compras**.  
+El diseño ha sido optimizado con **Tailwind CSS** para una experiencia moderna y fluida.
 
 ---
 
 ## 🧩 Características principales
 
-- 🌐 Navegación entre páginas mediante **React Router DOM**.
-- ⚙️ Estado global para almacenar los vehículos disponibles.
-- 🧾 Formulario para **agregar nuevos vehículos** al inventario.
-- 📋 Página con **tabla dinámica** que lista todos los vehículos registrados.
-- 🎨 Estilos implementados con **Tailwind CSS** para una interfaz moderna y responsiva.
+- 🌐 Navegación entre páginas mediante **React Router DOM**.  
+- ⚙️ Estado global para almacenar y actualizar los vehículos disponibles.  
+- 🧾 Formulario para **agregar nuevos vehículos** al inventario.  
+- 📋 Página con **tabla dinámica** que lista todos los vehículos registrados.  
+- 🔍 **Filtrado inteligente** por marca, modelo o año.  
+- 🚘 Página de **detalles individuales** de cada vehículo.  
+- ⭐ Función para **marcar un vehículo como posible compra**, con redirección automática al inventario.  
+- 🎨 Estilos implementados con **Tailwind CSS** para una interfaz moderna y responsiva.  
 - 📱 Diseño adaptable a distintos tamaños de pantalla.
 
 ---
